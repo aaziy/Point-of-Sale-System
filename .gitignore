@@ -1,0 +1,190 @@
+# ============================================================================
+# BUILD & COMPILATION OUTPUT
+# ============================================================================
+
+# Java compiled classes
+*.class
+/bin/
+/build/
+/dist/
+out/
+
+# Maven
+target/
+.m2/
+
+# Gradle
+.gradle/
+build/
+
+# NetBeans
+/nbproject/private/
+/nbproject/
+.netbeans/
+*.netbeans/
+.settings/
+.classpath
+.project
+
+# Package Files
+*.jar
+*.war
+*.ear
+*.zip
+
+# ============================================================================
+# IDE & EDITOR FILES
+# ============================================================================
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# Eclipse
+.eclipse/
+.classpath
+.project
+.settings/
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim
+*.swp
+*.swo
+*~
+
+# Emacs
+*~
+\#*\#
+.\#*
+
+# ============================================================================
+# OS & SYSTEM FILES
+# ============================================================================
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Windows
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+.directory
+.Trash/
+
+# ============================================================================
+# DATABASE FILES
+# ============================================================================
+
+# Backup database files
+*.backup
+*.bak
+*.old
+*.tmp
+
+# Lock files
+*.lock
+
+# Database logs
+*.log
+
+# ============================================================================
+# LOGS
+# ============================================================================
+
+# Java logs
+*.log
+logs/
+
+# Build logs
+build.log
+maven.log
+
+# ============================================================================
+# ENVIRONMENT & CONFIGURATION
+# ============================================================================
+
+# Configuration files with sensitive data
+config.properties
+config.xml
+database.properties
+local.properties
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# ============================================================================
+# TEMPORARY FILES
+# ============================================================================
+
+*.tmp
+*.temp
+temp/
+tmp/
+
+# ============================================================================
+# MISCELLANEOUS
+# ============================================================================
+
+# Compiled bytecode
+*.pyc
+__pycache__/
+
+# Node modules (if applicable)
+node_modules/
+npm-debug.log
+
+# Package lock files
+package-lock.json
+yarn.lock
+
+# ============================================================================
+# KEEP THESE FILES
+# ============================================================================
+
+# Include source code
+!src/
+!Database/
+!Documentation/
+
+# Include key files
+!README.md
+!.gitignore
+
+# ============================================================================
+# NOTES
+# ============================================================================
+
+# This .gitignore is optimized for Java POS System
+# Key exclusions:
+# 1. /bin/ /build/ - Compiled output (regenerated on build)
+# 2. .idea/ .classpath .project - IDE configuration
+# 3. *.class - Compiled Java files
+# 4. Logs and temp files
+# 5. Database backup files
+#
+# SECURITY REMINDERS:
+# - Never commit compiled .jar files with dependencies
+# - Keep database passwords in local configuration files
+# - Review .gitignore regularly
+# - Use configuration files for sensitive data (not in code)
